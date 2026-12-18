@@ -18,6 +18,8 @@ public:
 
             int remainder=prefix_sum % k;
 
+
+            // if the remainder become negative we make it positive
             if(remainder < 0) {
                 remainder+=k;
             }
@@ -25,8 +27,7 @@ public:
             if(mpp.find(remainder) != mpp.end()){
 
                 cnt+=mpp[remainder];
-
-                
+   
             }
 
 
